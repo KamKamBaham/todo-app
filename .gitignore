@@ -1,0 +1,6 @@
+# User data
+todos.txt
+
+# Python
+__pycache__/
+*.pyc
